@@ -1,0 +1,58 @@
+{
+  "nav": { "home": "Home", "shop": "Shop", "custom": "Custom Orders", "about": "Story" },
+  "hero": {
+    "eyebrow": "Sewn by hand · Forst, Brandenburg",
+    "title_a": "Heirloom",
+    "title_em": "for the small ones",
+    "title_b": ", and you.",
+    "lede": "Slow-stitched clothing in organic linens, soft cottons, and reclaimed wools. Each piece is cut, sewn, and finished by one pair of hands — yours next.",
+    "cta_a": "Shop the collection",
+    "cta_b": "Commission a piece"
+  },
+  "sections": {
+    "featured": { "eyebrow": "This week's bench", "title": "Just off the sewing table" },
+    "cats": { "eyebrow": "Browse by", "title": "What it's for" },
+    "story": { "eyebrow": "From the studio", "title": "One pair of hands, one piece at a time" },
+    "custom": { "eyebrow": "Made-to-measure", "title": "Tell me about the piece you're imagining" }
+  },
+  "cats": [
+    { "id": "baby",   "name": "Baby & first year",  "count": 14 },
+    { "id": "kids",   "name": "Little ones (1–8)",  "count": 22 },
+    { "id": "adults", "name": "Grown-ups",           "count": 11 },
+    { "id": "custom", "name": "Made-to-measure",     "count": null }
+  ],
+  "trust": {
+    "organic": "Organic fabrics",
+    "handmade": "Hand-sewn",
+    "shipping": "EU shipping"
+  },
+  "add": "Add to cart",
+  "sizeGuide": "Size guide",
+  "careNotes": "Care & fabric",
+  "shipping": "Ships in 3–5 days",
+  "colors": "colors",
+  "sizes": "sizes",
+  "pieces": "pieces",
+  "see_all": "See all",
+  "more_from_studio": "More from the studio",
+  "start_request": "Start a request",
+  "story_body": "I sew in a former schoolhouse in Forst, looking out at an old apple tree. Each piece gets its time — choosing fabric, cutting, stitching, hemming, labeling. No warehouse, no mass production. Just whatever wants to come into being right now.",
+  "custom_body": "Christening gowns, groomsmen vests, the one heirloom that should never be lost. Write to me — we'll take our time.",
+  "home": "Home",
+  "shop": "Shop",
+  "in_stock": "in stock",
+  "zoom_hint": "Hover to zoom",
+  "remove": "Remove",
+  "your_basket": "Your basket",
+  "nothing_yet": "Nothing here yet",
+  "browse_fresh": "Browse what's fresh from the bench.",
+  "subtotal": "Subtotal",
+  "shipping_calc": "calculated next",
+  "checkout": "Checkout",
+  "ships_carbon": "Ships in 3–5 days · carbon-neutral",
+  "gots": "GOTS certified",
+  "details": "Details",
+  "who_made": "Who made it",
+  "fresh_bench": "fresh off the bench",
+  "last_thursday": "last Thursday"
+}

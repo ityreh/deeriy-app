@@ -1,0 +1,58 @@
+{
+  "nav": { "home": "Start", "shop": "Shop", "custom": "Maßanfertigung", "about": "Werkstatt" },
+  "hero": {
+    "eyebrow": "Von Hand genäht · Forst, Brandenburg",
+    "title_a": "Erbstücke",
+    "title_em": "für die Kleinen",
+    "title_b": " und für dich.",
+    "lede": "Langsam genähte Kleidung aus Bio-Leinen, weicher Baumwolle und recycelter Wolle. Jedes Stück wird von einem Paar Händen zugeschnitten, genäht und gesäumt — bald von deinen.",
+    "cta_a": "Zur Kollektion",
+    "cta_b": "Anfertigung anfragen"
+  },
+  "sections": {
+    "featured": { "eyebrow": "Diese Woche", "title": "Frisch von der Nähmaschine" },
+    "cats": { "eyebrow": "Stöbern nach", "title": "Wofür ist es?" },
+    "story": { "eyebrow": "Aus der Werkstatt", "title": "Ein Paar Hände, ein Stück nach dem anderen" },
+    "custom": { "eyebrow": "Maßanfertigung", "title": "Erzähl mir vom Stück, das du dir vorstellst" }
+  },
+  "cats": [
+    { "id": "baby",   "name": "Baby & erstes Jahr", "count": 14 },
+    { "id": "kids",   "name": "Kleine (1–8)",        "count": 22 },
+    { "id": "adults", "name": "Erwachsene",           "count": 11 },
+    { "id": "custom", "name": "Maßanfertigung",       "count": null }
+  ],
+  "trust": {
+    "organic": "Bio-Stoffe",
+    "handmade": "Handgenäht",
+    "shipping": "EU-weiter Versand"
+  },
+  "add": "In den Warenkorb",
+  "sizeGuide": "Größentabelle",
+  "careNotes": "Pflege & Stoff",
+  "shipping": "Versand in 3–5 Tagen",
+  "colors": "Farben",
+  "sizes": "Größen",
+  "pieces": "Stück",
+  "see_all": "Alle ansehen",
+  "more_from_studio": "Mehr aus der Werkstatt",
+  "start_request": "Anfrage starten",
+  "story_body": "Ich nähe in einem ehemaligen Lehrerinnenzimmer in Forst, mit Blick auf einen alten Apfelbaum. Jedes Stück bekommt seine Zeit — Stoffwahl, Zuschnitt, Naht, Saum, Etikett. Kein Lager, keine Massenproduktion. Nur das, was gerade entstehen darf.",
+  "custom_body": "Tauf-Kleider, Trauzeugen-Westen, das eine Erbstück, das nie verloren gehen soll. Schreib mir — wir nehmen uns Zeit.",
+  "home": "Start",
+  "shop": "Shop",
+  "in_stock": "auf Lager",
+  "zoom_hint": "Bewegen zum Zoomen",
+  "remove": "Entfernen",
+  "your_basket": "Warenkorb",
+  "nothing_yet": "Noch leer",
+  "browse_fresh": "Stöbere durch die frischen Stücke.",
+  "subtotal": "Zwischensumme",
+  "shipping_calc": "wird berechnet",
+  "checkout": "Zur Kasse",
+  "ships_carbon": "Versand in 3–5 Tagen · CO₂-neutral",
+  "gots": "GOTS-zertifiziert",
+  "details": "Details",
+  "who_made": "Wer hat's gemacht",
+  "fresh_bench": "frisch genäht",
+  "last_thursday": "letzten Donnerstag"
+}
