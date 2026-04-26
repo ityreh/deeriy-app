@@ -1,5 +1,4 @@
 import { Component, OnInit, inject, signal } from '@angular/core';
-import { CommonModule } from '@angular/common';
 import { Router, ActivatedRoute } from '@angular/router';
 import { TranslateModule } from '@ngx-translate/core';
 import { LangService } from '../../services/lang.service';
@@ -11,7 +10,7 @@ import { Product } from '../../models/product.model';
 @Component({
   selector: 'app-pdp',
   standalone: true,
-  imports: [CommonModule, TranslateModule],
+  imports: [TranslateModule],
   template: `
     <div class="page container">
       @if (product()) {

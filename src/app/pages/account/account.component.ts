@@ -1,11 +1,10 @@
 import { Component, inject, signal } from '@angular/core';
-import { CommonModule } from '@angular/common';
 import { LangService } from '../../services/lang.service';
 
 @Component({
   selector: 'app-account',
   standalone: true,
-  imports: [CommonModule],
+  imports: [],
   template: `
     <div class="page container">
       <div style="padding-top:48px;">

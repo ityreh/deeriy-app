@@ -1,11 +1,10 @@
-import { Injectable, signal } from '@angular/core';
+import { inject, Injectable, signal } from '@angular/core';
 import { TranslateService } from '@ngx-translate/core';
 
 @Injectable({ providedIn: 'root' })
 export class LangService {
   current = signal<'en' | 'de'>('en');
-
-  constructor(private translate: TranslateService) {}
+  private translate = inject(TranslateService);
 
   toggle(): void {
     const next = this.current() === 'en' ? 'de' : 'en';

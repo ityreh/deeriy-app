@@ -1,4 +1,4 @@
-import { Component, inject, OnInit } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { TranslateService } from '@ngx-translate/core';
 import { HeaderComponent } from './components/header/header.component';
@@ -18,11 +18,8 @@ import { CartDrawerComponent } from './components/cart-drawer/cart-drawer.compon
     <app-cart-drawer></app-cart-drawer>
   `,
 })
-export class AppComponent implements OnInit {
-  private translate = inject(TranslateService);
-
-  ngOnInit(): void {
-    this.translate.setDefaultLang('en');
-    this.translate.use('en');
+export class AppComponent {
+  constructor() {
+    inject(TranslateService).use('en');
   }
 }

@@ -1,5 +1,4 @@
 import { Component, inject } from '@angular/core';
-import { CommonModule } from '@angular/common';
 import { Router } from '@angular/router';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { LangService } from '../../services/lang.service';
@@ -9,7 +8,7 @@ import { PRODUCTS } from '../../models/data';
 @Component({
   selector: 'app-home',
   standalone: true,
-  imports: [CommonModule, TranslateModule, ProductCardComponent],
+  imports: [TranslateModule, ProductCardComponent],
   template: `
     <div class="page">
       <!-- Hero -->

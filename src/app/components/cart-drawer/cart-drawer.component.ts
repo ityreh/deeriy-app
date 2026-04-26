@@ -1,5 +1,4 @@
 import { Component, inject } from '@angular/core';
-import { CommonModule } from '@angular/common';
 import { Router } from '@angular/router';
 import { CartService } from '../../services/cart.service';
 import { CartDrawerService } from '../../services/cart-drawer.service';
@@ -9,7 +8,7 @@ import { CartItem } from '../../models/product.model';
 @Component({
   selector: 'app-cart-drawer',
   standalone: true,
-  imports: [CommonModule],
+  imports: [],
   template: `
     <div class="drawer-backdrop" [class.open]="drawer.open()" (click)="drawer.hide()"></div>
     <aside class="drawer" [class.open]="drawer.open()">

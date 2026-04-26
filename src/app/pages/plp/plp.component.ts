@@ -1,5 +1,4 @@
 import { Component, OnInit, inject, signal, computed } from '@angular/core';
-import { CommonModule } from '@angular/common';
 import { Router, ActivatedRoute } from '@angular/router';
 import { FormsModule } from '@angular/forms';
 import { LangService } from '../../services/lang.service';
@@ -9,7 +8,7 @@ import { PRODUCTS } from '../../models/data';
 @Component({
   selector: 'app-plp',
   standalone: true,
-  imports: [CommonModule, FormsModule, ProductCardComponent],
+  imports: [FormsModule, ProductCardComponent],
   template: `
     <div class="page container">
       <div style="padding-top:48px;">

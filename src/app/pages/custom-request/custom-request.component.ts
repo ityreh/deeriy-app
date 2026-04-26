@@ -1,5 +1,4 @@
 import { Component, inject, signal } from '@angular/core';
-import { CommonModule } from '@angular/common';
 import { Router } from '@angular/router';
 import { FormsModule } from '@angular/forms';
 import { LangService } from '../../services/lang.service';
@@ -7,7 +6,7 @@ import { LangService } from '../../services/lang.service';
 @Component({
   selector: 'app-custom-request',
   standalone: true,
-  imports: [CommonModule, FormsModule],
+  imports: [FormsModule],
   template: `
     <div class="page container" style="padding-top:48px;">
       @if (submitted()) {

@@ -1,5 +1,4 @@
 import { Component, inject, signal, computed } from '@angular/core';
-import { CommonModule } from '@angular/common';
 import { Router } from '@angular/router';
 import { FormsModule } from '@angular/forms';
 import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
@@ -12,7 +11,7 @@ import { Pattern, Fabric } from '../../models/product.model';
 @Component({
   selector: 'app-builder',
   standalone: true,
-  imports: [CommonModule, FormsModule],
+  imports: [FormsModule],
   styles: [`.pattern-card { cursor:pointer; padding:20px; background:var(--paper); border:1px solid var(--line-soft); border-radius:16px; transition:transform 0.2s,border-color 0.2s; } .pattern-card:hover { transform:translateY(-3px); border-color:var(--ink); }`],
   template: `
     <div class="page">
